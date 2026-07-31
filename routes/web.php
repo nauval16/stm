@@ -48,6 +48,7 @@ Route::middleware(['auth', 'admin'])->group(function () {
 
         // DATA USER
         Route::get('/admin/users', [AdminUserController::class, 'index'])->name('admin.users.index');
+        Route::post('/users/{id}/toggle', [AdminUserController::class, 'toggleStatus'])->name('admin.users.toggle');
 
         // DATA PENGADUAN
         Route::get('/admin/pengaduan', [AdminPengaduanController::class, 'index'])->name('admin.pengaduan.index');

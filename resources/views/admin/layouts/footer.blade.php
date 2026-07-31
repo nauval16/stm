@@ -4,7 +4,7 @@
             Smart Traffic Management
         </h2>
         <p class="text-sm text-gray-600">
-            Kabupaten Bandung — Kelompok 2
+            Kabupaten Bandung — Sikece
         </p>
         <p class="text-xs text-gray-400 mt-4">
             © {{ date('Y') }} Kelompok 2 — All rights reserved.

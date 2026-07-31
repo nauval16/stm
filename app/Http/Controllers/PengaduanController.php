@@ -36,7 +36,7 @@ class PengaduanController extends Controller
             'deskripsi'  => 'required|string',
             'jalan_id'   => 'required|exists:jalan,id',
             'lokasi'     => 'required|string|max:255',
-            'lampiran.*' => 'nullable|image|mimes:jpg,jpeg,png|max:2048'
+            'lampiran.*' => 'nullable|image|mimes:jpg,jpeg,png|max:5120' // jadi 5MB
         ]);
 
         // Simpan pengaduan

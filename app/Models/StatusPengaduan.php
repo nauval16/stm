@@ -11,7 +11,12 @@ class StatusPengaduan extends Model
 
     protected $table = 'status_pengaduan';
 
-    protected $fillable = ['pengaduan_id', 'status', 'deskripsi'];
+    protected $fillable = [
+        'pengaduan_id', 
+        'status', 
+        'deskripsi', 
+        'foto_bukti' 
+    ];
 
     public function pengaduan()
     {

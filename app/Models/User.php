@@ -23,6 +23,7 @@ class User extends Authenticatable
         'level',
         'email',
         'password',
+        'is_active',
     ];
 
     /**
@@ -39,6 +40,7 @@ class User extends Authenticatable
     protected $casts = [
         'email_verified_at' => 'datetime',
         'password' => 'hashed',
+        'is_active' => 'boolean',
     ];
 
     /* ================= RELASI ================= */
@@ -55,7 +57,6 @@ class User extends Authenticatable
         return $this->hasMany(Ulasan::class, 'user_id');
     }
 
-    /* ================= HELPER ROLE ================= */
 
     public function isAdmin()
     {

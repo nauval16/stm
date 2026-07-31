@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Ulasan Pengguna - Smart Traffic Bandung</title>
+  {{-- Favicon Logo STM --}}
+    <link rel="icon" type="image/png" href="{{ asset('img/logo1.png') }}">
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
@@ -11,10 +13,13 @@
 
 <!-- NAVBAR -->
 <div class="w-full bg-white shadow px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3">
-  <div class="flex items-center gap-3">
-    <img src="{{ asset('img/logo1.jpg') }}" class="h-10">
-    <h1 class="text-xl font-bold text-blue-800">Smart Traffic - Bandung</h1>
-  </div>
+        <!-- Logo & Judul -->
+        <a href="{{ url('/') }}" class="flex items-center gap-3 shrink-0">
+            <img src="{{ asset('img/logo1.png') }}" alt="Logo" class="h-10">
+            <span class="text-2xl font-bold text-blue-800">
+                Smart Traffic - Bandung
+            </span>
+        </a>
 
   <div class="flex items-center gap-4">
     <a href="{{ url('/') }}" class="text-sm text-blue-700 hover:underline">

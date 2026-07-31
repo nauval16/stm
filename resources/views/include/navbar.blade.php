@@ -7,7 +7,7 @@
 
         <!-- Logo & Judul -->
         <a href="{{ url('/') }}" class="flex items-center gap-3 shrink-0">
-            <img src="{{ asset('img/logo1.jpg') }}" alt="Logo" class="h-10">
+            <img src="{{ asset('img/logo1.png') }}" alt="Logo" class="h-10">
             <span class="text-2xl font-bold text-blue-800">
                 Smart Traffic - Bandung
             </span>
